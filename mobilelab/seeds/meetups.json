@@ -1,0 +1,50 @@
+[
+  {
+    "id": "demo-1",
+    "title": "Comunidad Piura",
+    "aliases": [
+      "Alba",
+      "Bruno",
+      "Cielo",
+      "Dani",
+      "Eva",
+      "Félix"
+    ],
+    "roundCount": 3,
+    "minutes": 3,
+    "completed": 0,
+    "elapsedSeconds": 0,
+    "startedMs": null
+  },
+  {
+    "id": "demo-2",
+    "title": "Círculo de diseño",
+    "aliases": [
+      "Luz",
+      "Leo",
+      "Paz",
+      "Mar",
+      "Sol"
+    ],
+    "roundCount": 5,
+    "minutes": 4,
+    "completed": 2,
+    "elapsedSeconds": 0,
+    "startedMs": null
+  },
+  {
+    "id": "demo-3",
+    "title": "Café de ideas",
+    "aliases": [
+      "Ari",
+      "Nico",
+      "Ren",
+      "Vale"
+    ],
+    "roundCount": 3,
+    "minutes": 2,
+    "completed": 3,
+    "elapsedSeconds": 0,
+    "startedMs": null
+  }
+]
