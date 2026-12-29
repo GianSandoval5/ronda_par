@@ -1,0 +1,6 @@
+schema_version: 1
+resources:
+  meetups:
+    path: /api/meetups
+    id: id
+    seed: seeds/meetups.json
